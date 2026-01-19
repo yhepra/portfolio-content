@@ -1,0 +1,27 @@
+# Cerita Saya
+
+Saya berasal dari latar belakang non-IT.
+
+Saya belajar Psikologi, di mana saya mengembangkan pemikiran analitis, keterampilan komunikasi, dan pemecahan masalah yang terstruktur. Ketertarikan saya pada pengembangan perangkat lunak bermula dari rasa ingin tahu—memahami bagaimana sistem bekerja dan bagaimana logika serta data dapat memecahkan masalah dunia nyata.
+
+Saya mulai belajar pemrograman secara mandiri, dimulai dari algoritma, struktur data, dan basis data menggunakan C dan MySQL. Seiring berjalannya waktu, saya beralih ke pengembangan web dengan HTML, CSS, JavaScript, dan akhirnya fokus pada pengembangan backend menggunakan C# dan ASP.NET.
+
+## Belajar dengan Mengajar
+
+Antara tahun 2020 dan 2023, saya aktif sebagai instruktur pelatihan pemrograman (non-formal), mengajarkan materi seperti algoritma, C/C#, basis data, ASP.NET Core MVC, dan dasar React.js. Mengajar memperkuat pemahaman saya tentang fundamental dan membentuk cara saya mendekati kode hari ini—mengutamakan kejelasan, kemudahan pemeliharaan, dan logika yang bersih.
+
+Saya juga menjabat sebagai Kepala Divisi Akademik di sebuah organisasi mahasiswa, yang meningkatkan keterampilan kepemimpinan dan komunikasi saya.
+
+## Pengalaman Profesional
+
+Pada Juli 2023, saya memulai karir profesional saya sebagai .NET Developer di PT Sakura System Solutions di Jakarta.
+
+Saya bekerja pada aplikasi HRIS/HRSS perusahaan di lingkungan multi-perusahaan, menangani modul Penggajian (Payroll), Absensi, Cuti, Lembur, dan Pelaporan. Tanggung jawab saya meliputi pengembangan modul, penanganan permintaan perubahan (change request), perbaikan bug, kustomisasi laporan, migrasi sistem, dan berkolaborasi langsung dengan pemangku kepentingan HR dan IT. Saya juga dipercaya sebagai PIC Developer di beberapa proyek.
+
+## Cara Saya Bekerja
+
+Saya fokus memahami aturan bisnis sebelum menulis kode, terutama dalam sistem yang kompleks seperti penggajian di mana akurasi sangat penting. Saya lebih memilih solusi yang mudah dibaca dan dipelihara daripada perbaikan cepat, serta menghargai komunikasi yang jelas dan penanganan perubahan sistem yang hati-hati.
+
+## Hari Ini
+
+Saat ini, saya adalah .NET Developer dengan pengalaman profesional lebih dari dua tahun dalam sistem HR perusahaan. Saya terus meningkatkan keterampilan saya, khususnya dalam .NET Core dan modernisasi sistem, sambil mempertahankan rasa tanggung jawab yang kuat terhadap sistem yang saya bangun.

@@ -1,0 +1,27 @@
+# My Story
+
+I come from a non-IT background.
+
+I studied Psychology, where I developed analytical thinking, communication skills, and structured problem-solving. My interest in software development started from curiosity—understanding how systems work and how logic and data can solve real-world problems.
+
+I began learning programming independently, starting from algorithms, data structures, and databases using C and MySQL. Over time, I transitioned into web development with HTML, CSS, JavaScript, and eventually focused on backend development using C# and ASP.NET.
+
+## Learning by Teaching
+
+Between 2020 and 2023, I was actively involved in teaching programming through non-formal training, covering topics such as algorithms, C/C#, databases, ASP.NET Core MVC, and basic React.js. Teaching strengthened my understanding of fundamentals and shaped how I approach code today—prioritizing clarity, maintainability, and clean logic.
+
+I also served as Head of the Academic Division in a student organization, which improved my leadership and communication skills.
+
+## Professional Experience
+
+In July 2023, I started my professional career as a .NET Developer at PT Sakura System Solutions in Jakarta.
+
+I work on enterprise HRIS/HRSS applications in a multi-company environment, handling Payroll, Attendance, Leave, Overtime, and Reporting modules. My responsibilities include module development, change request handling, bug fixing, report customization, system migration, and collaborating directly with HR and IT stakeholders. I have also been trusted as a PIC Developer on several projects.
+
+## How I Work
+
+I focus on understanding business rules before writing code, especially in complex systems like payroll where accuracy is critical. I prefer readable, maintainable solutions over quick fixes and value clear communication and careful handling of system changes.
+
+## Today
+
+Today, I am a .NET Developer with over two years of professional experience in enterprise HR systems. I continue to improve my skills, particularly in .NET Core and system modernization, while maintaining a strong sense of responsibility for the systems I build.
