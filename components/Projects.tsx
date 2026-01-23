@@ -10,6 +10,8 @@ type Project = {
   description: string;
   techStack: string[];
   image: string;
+  company?: string;
+  link?: string;
 };
 
 export default function Projects({ content }: { content: string }) {
@@ -27,6 +29,8 @@ export default function Projects({ content }: { content: string }) {
       let description = "";
       let techStack: string[] = [];
       let image = "";
+      let company = "";
+      let link = "";
 
       lines.slice(1).forEach((line) => {
         if (line.startsWith("Focus:")) {
@@ -40,11 +44,15 @@ export default function Projects({ content }: { content: string }) {
             .map((item) => item.trim());
         } else if (line.startsWith("Image:")) {
           image = line.replace("Image:", "").trim();
+        } else if (line.startsWith("Company:")) {
+          company = line.replace("Company:", "").trim();
+        } else if (line.startsWith("Link:")) {
+          link = line.replace("Link:", "").trim();
         }
       });
 
       if (title) {
-        projects.push({ title, focus, description, techStack, image });
+        projects.push({ title, focus, description, techStack, image, company, link });
       }
     });
 
@@ -74,14 +82,29 @@ export default function Projects({ content }: { content: string }) {
             </div>
 
             <div className="p-6 flex-1 flex flex-col">
-              <h3 className="text-xl font-bold mb-2 text-gray-900 dark:text-white">
-                {project.title}
+              <h3 className="text-xl font-bold mb-2 text-gray-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
+                <a href={project.link} target="_blank" rel="noopener noreferrer">
+                  {project.title}
+                </a>
               </h3>
               
               <div className="mb-4">
                 <span className="text-xs font-semibold uppercase tracking-wider text-blue-600 dark:text-blue-400">
                   {project.focus}
                 </span>
+                {project.company && (
+                  <div className="text-xs text-gray-500 dark:text-gray-400 mt-1 flex items-center gap-1">
+                    <span>@</span>
+                    <a 
+                      href={project.link} 
+                      target="_blank" 
+                      rel="noopener noreferrer"
+                      className="hover:text-blue-600 dark:hover:text-blue-400 transition-colors underline decoration-dotted"
+                    >
+                      {project.company}
+                    </a>
+                  </div>
+                )}
               </div>
 
               <p className="text-gray-600 dark:text-gray-300 text-sm mb-6 flex-1">
