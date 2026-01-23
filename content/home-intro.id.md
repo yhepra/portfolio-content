@@ -1,6 +1,6 @@
 # Halo, Saya Yoga
 
-Enterprise .NET Developer dengan spesialisasi di HRIS.
+.NET Developer dengan spesialisasi di HRIS.
 
 Saya memiliki pengalaman profesional lebih dari dua tahun dalam mengembangkan dan memelihara aplikasi HRIS/HRSS di lingkungan multi-perusahaan. Pekerjaan saya berfokus pada akurasi penggajian (payroll), logika absensi, pelaporan perusahaan, dan keandalan sistem.
 

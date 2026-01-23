@@ -11,6 +11,7 @@ const navItems = [
   { nameKey: "home", href: "#home" },
   { nameKey: "myStory", href: "#my-story" },
   { nameKey: "techStack", href: "#tech-stack" },
+  { nameKey: "projects", href: "#projects" },
   { nameKey: "contact", href: "#contact" },
 ];
 

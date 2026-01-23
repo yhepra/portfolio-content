@@ -16,6 +16,9 @@ export default async function Home() {
   
   const techStackEn = await getMarkdownContent("tech-stack.en.md");
   const techStackId = await getMarkdownContent("tech-stack.id.md");
+
+  const projectsEn = await getMarkdownContent("projects.en.md");
+  const projectsId = await getMarkdownContent("projects.id.md");
   
   const contactEn = await getMarkdownContent("contact.en.md");
   const contactId = await getMarkdownContent("contact.id.md");
@@ -24,6 +27,7 @@ export default async function Home() {
     home: { en: homeEn, id: homeId },
     story: { en: storyEn, id: storyId },
     techStack: { en: techStackEn, id: techStackId },
+    projects: { en: projectsEn, id: projectsId },
     contact: { en: contactEn, id: contactId },
   };
 
