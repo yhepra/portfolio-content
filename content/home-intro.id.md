@@ -1,6 +1,6 @@
-# Halo, Saya Yoga
+# Halo, Saya Yoga Hendrapratama
 
-.NET Developer dengan spesialisasi di HRIS.
+.NET Developer 
 
 Saya memiliki pengalaman profesional lebih dari dua tahun dalam mengembangkan dan memelihara aplikasi HRIS/HRSS di lingkungan multi-perusahaan. Pekerjaan saya berfokus pada akurasi penggajian (payroll), logika absensi, pelaporan perusahaan, dan keandalan sistem.
 

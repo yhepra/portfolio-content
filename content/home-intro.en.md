@@ -1,6 +1,6 @@
-# Hello, I'm Yoga
+# Hello, I'm Yoga Hendrapratama
 
-.NET Developer specializing in HRIS.
+.NET Developer
 
 I have over two years of professional experience developing and maintaining HRIS/HRSS applications in multi-company environments. My work focuses on payroll accuracy, attendance logic, enterprise reporting, and system reliability.
 
