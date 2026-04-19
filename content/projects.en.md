@@ -21,3 +21,11 @@ Tech Stack: C#, ASP.NET MVC, SQL Server, RDLC, ClosedXML
 Company: PT Sakura System Solutions
 Link: https://www.sakura-system.co.id/
 Image: /images/spisy-enterprise.png
+
+# GenerateInvoice
+Focus: Invoice Generator Web Application
+Description: Developed a web-based invoice generator application to help individuals and small businesses create, manage, and distribute invoices efficiently. Features include quick invoice creation, customer management, and a clean, user-friendly interface. Built as a personal project with a focus on usability, performance, and flexibility to support various billing needs.
+Tech Stack: Laravel, ReactJS, MySQL
+Company: Personal Project
+Link: https://generateinvoice.id/
+Image: /images/generate-invoice.png
