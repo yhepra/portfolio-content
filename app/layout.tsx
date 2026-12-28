@@ -20,7 +20,7 @@ const geistMono = Geist_Mono({
 
 const title = "Yoga Hendrapratama (Yhepra) | .NET Developer";
 const description =
-  "Portfolio of Yoga Hendrapratama, a .NET Developer working on enterprise HRIS, payroll, attendance, and reporting systems.";
+  "Portfolio of Yoga Hendrapratama, a .NET Developer building enterprise systems for HRIS, payroll, and financial risk management.";
 
 export const metadata: Metadata = {
   title,

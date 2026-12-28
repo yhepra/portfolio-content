@@ -16,7 +16,11 @@ Saya juga menjabat sebagai Kepala Divisi Akademik di sebuah organisasi mahasiswa
 
 Pada Juli 2023, saya memulai karir profesional saya sebagai .NET Developer di PT Sakura System Solutions di Jakarta.
 
-Saya bekerja pada aplikasi HRIS/HRSS perusahaan di lingkungan multi-perusahaan, menangani modul Penggajian (Payroll), Absensi, Cuti, Lembur, dan Pelaporan. Tanggung jawab saya meliputi pengembangan modul, penanganan permintaan perubahan (change request), perbaikan bug, kustomisasi laporan, migrasi sistem, dan berkolaborasi langsung dengan pemangku kepentingan HR dan IT. Saya juga dipercaya sebagai PIC Developer di beberapa proyek.
+Hingga Januari 2026, saya bekerja pada aplikasi HRIS/HRSS perusahaan di lingkungan multi-perusahaan, menangani modul Penggajian (Payroll), Absensi, Cuti, Lembur, dan Pelaporan. Tanggung jawab saya meliputi pengembangan modul, penanganan permintaan perubahan (change request), perbaikan bug, kustomisasi laporan, migrasi sistem, dan berkolaborasi langsung dengan pemangku kepentingan HR dan IT. Saya juga dipercaya sebagai PIC Developer di beberapa proyek.
+
+Dari November 2025 hingga Januari 2026, saya juga menjadi Project Coordinator di TechnoMonsta, mengoordinasikan pengembangan aplikasi mobile HaiSawit dan menjadi penghubung antara klien dan tim teknis.
+
+Sejak Maret 2026, saya bekerja sebagai Software Engineer di NawaData sebagai kontraktor independen melalui Diksha Teknologi Indonesia. Saya mengembangkan modul manajemen risiko untuk klien perbankan di platform OneRisk menggunakan VB.NET, stored procedure SQL Server, dan SSRS.
 
 ## Membangun Produk Sendiri
 
@@ -30,4 +34,4 @@ Saya fokus memahami aturan bisnis sebelum menulis kode, terutama dalam sistem ya
 
 ## Hari Ini
 
-Saat ini, saya adalah .NET Developer dengan pengalaman profesional lebih dari tiga tahun dalam sistem HR perusahaan. Saya terus meningkatkan keterampilan saya, khususnya dalam .NET Core dan modernisasi sistem, sambil mempertahankan rasa tanggung jawab yang kuat terhadap sistem yang saya bangun.
+Saat ini, saya adalah .NET Developer dengan pengalaman profesional lebih dari tiga tahun dalam sistem perusahaan, mencakup HR, penggajian, dan manajemen risiko keuangan. Saya terus meningkatkan keterampilan saya, khususnya dalam ASP.NET Core dan modernisasi sistem, sambil mempertahankan rasa tanggung jawab yang kuat terhadap sistem yang saya bangun.

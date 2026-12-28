@@ -2,6 +2,6 @@
 
 .NET Developer
 
-I have over three years of professional experience developing and maintaining HRIS/HRSS applications in multi-company environments. My work focuses on payroll accuracy, attendance logic, enterprise reporting, and system reliability.
+I have over three years of professional experience building and maintaining enterprise systems, from HRIS and payroll to financial risk management for banking clients. My work focuses on complex business logic, SQL Server, enterprise reporting, and system reliability.
 
 Coming from a non-IT background, I bring strong analytical thinking, clear communication, and a responsible approach to building systems that directly impact people and businesses.
