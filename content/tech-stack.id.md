@@ -2,16 +2,20 @@
 
 **Backend**
 - C#, ASP.NET MVC, .NET Framework
-- .NET Core (sedang dipelajari)
+- ASP.NET Core, EF Core
+- Quarkus (Java)
+- Laravel (PHP)
 
 **Database & Reporting**
-- SQL Server
-- RDLC, ClosedXML
+- SQL Server, MySQL
+- RDLC, ClosedXML, JasperReports
 - Dapper
 
-**Frontend**
+**Frontend & Mobile**
 - JavaScript, jQuery, DevExtreme
+- React, TailwindCSS
+- Flutter (Dart)
 
 **Tools**
-- GitHub, GitLab
+- GitHub, GitLab, Docker
 - Visual Studio, Visual Studio Code

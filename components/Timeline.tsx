@@ -9,7 +9,7 @@ interface TimelineItem {
   description: string;
 }
 
-const timelineData = {
+const timelineData: Record<"en" | "id", TimelineItem[]> = {
   en: [
     {
       year: "Before 2020",

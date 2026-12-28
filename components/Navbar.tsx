@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useState, useEffect } from "react";
+import { useState, useEffect, useSyncExternalStore } from "react";
 import { Menu, X, Sun, Moon, Globe } from "lucide-react";
 import { useActiveSection } from "./ActiveSectionContext";
 import { useLanguage } from "./LanguageContext";
@@ -13,20 +13,22 @@ const navItems = [
   { nameKey: "techStack", href: "#tech-stack" },
   { nameKey: "projects", href: "#projects" },
   { nameKey: "contact", href: "#contact" },
-];
+] as const;
+
+const noopSubscribe = () => () => {};
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const { activeSection, setActiveSection } = useActiveSection();
   const { language, setLanguage, t } = useLanguage();
-  const { theme, setTheme } = useTheme();
-  const [mounted, setMounted] = useState(false);
+  const { resolvedTheme, setTheme } = useTheme();
+  // False while prerendering and hydrating, true afterwards.
+  const mounted = useSyncExternalStore(noopSubscribe, () => true, () => false);
 
   const toggleTheme = (e: React.MouseEvent<HTMLButtonElement>) => {
-    const isDark = theme === "dark";
+    const isDark = resolvedTheme === "dark";
     const newTheme = isDark ? "light" : "dark";
 
-    // @ts-ignore
     if (!document.startViewTransition) {
       setTheme(newTheme);
       return;
@@ -39,7 +41,6 @@ export default function Navbar() {
       Math.max(y, innerHeight - y)
     );
 
-    // @ts-ignore
     const transition = document.startViewTransition(() => {
       setTheme(newTheme);
     });
@@ -64,8 +65,6 @@ export default function Navbar() {
   };
 
   useEffect(() => {
-    setMounted(true);
-    
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -74,7 +73,9 @@ export default function Navbar() {
           }
         });
       },
-      { threshold: 0.5 }
+      // Track whichever section crosses the middle of the viewport, so sections
+      // taller than the screen are detected too.
+      { rootMargin: "-50% 0px -50% 0px" }
     );
 
     document.querySelectorAll("section[id]").forEach((section) => {
@@ -82,7 +83,7 @@ export default function Navbar() {
     });
 
     return () => observer.disconnect();
-  }, []);
+  }, [setActiveSection]);
 
   return (
     <nav className="border-b border-gray-200 dark:border-gray-800 bg-white dark:bg-black sticky top-0 z-50">
@@ -128,7 +129,7 @@ export default function Navbar() {
                 className="p-2 rounded-md text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-50"
                 aria-label="Toggle Theme"
               >
-                {mounted && theme === "dark" ? <Sun size={20} /> : <Moon size={20} />}
+                {mounted && resolvedTheme === "dark" ? <Sun size={20} /> : <Moon size={20} />}
               </button>
             </div>
           </div>
@@ -139,18 +140,21 @@ export default function Navbar() {
                <button
                 onClick={() => setLanguage(language === "en" ? "id" : "en")}
                 className="p-2 rounded-md text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-50 font-medium"
+                aria-label="Toggle Language"
               >
                 {language.toUpperCase()}
               </button>
                <button
                 onClick={toggleTheme}
                 className="p-2 rounded-md text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-50"
+                aria-label="Toggle Theme"
               >
-                {mounted && theme === "dark" ? <Sun size={20} /> : <Moon size={20} />}
+                {mounted && resolvedTheme === "dark" ? <Sun size={20} /> : <Moon size={20} />}
               </button>
             </div>
             <button
               onClick={() => setIsOpen(!isOpen)}
+              aria-expanded={isOpen}
               className="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 dark:hover:bg-gray-800 focus:outline-none"
             >
               <span className="sr-only">Open main menu</span>
