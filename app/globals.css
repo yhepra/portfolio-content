@@ -1,32 +1,137 @@
 @import "tailwindcss";
-@plugin "@tailwindcss/typography";
 
 /* Force class-based dark mode */
 @custom-variant dark (&:where(.dark, .dark *));
 
-@theme {
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+/* Palette: carbon ink on the coloured sheets of a multi-part form. */
+:root {
+  --ground: #eef2fb;
+  --sheet: #ffffff;
+  --sheet-blue: #cfe0fb;
+  --sheet-pink: #fad3dc;
+  --sheet-canary: #fceb9f;
+  --ink: #18235c;
+  --ink-soft: #434d80;
+  --line: #bcc7e8;
+  --accent: #2b3fd0;
+  --on-accent: #ffffff;
+  color-scheme: light;
+}
+
+.dark {
+  --ground: #0f1638;
+  --sheet: #1a2454;
+  --sheet-blue: #203c7c;
+  --sheet-pink: #5a2742;
+  --sheet-canary: #4a4118;
+  --ink: #eef1ff;
+  --ink-soft: #c0c9ee;
+  --line: #3b4889;
+  --accent: #a9b9ff;
+  --on-accent: #0f1638;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --font-sans: var(--font-archivo), Arial, Helvetica, sans-serif;
+  --color-ground: var(--ground);
+  --color-sheet: var(--sheet);
+  --color-sheet-blue: var(--sheet-blue);
+  --color-sheet-pink: var(--sheet-pink);
+  --color-sheet-canary: var(--sheet-canary);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
 }
 
 html {
   scroll-behavior: smooth;
 }
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-.dark {
-  --background: #0a0a0a;
-  --foreground: #ededed;
-}
-
 body {
-  background: transparent;
-  color: var(--foreground);
-  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  background: var(--ground);
+  color: var(--ink);
+  font-family: var(--font-archivo), Arial, Helvetica, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+@layer components {
+  /* The tilted slip copies may poke past the screen edge on phones. */
+  main {
+    overflow-x: clip;
+  }
+
+  .display {
+    font-stretch: 118%;
+    font-weight: 750;
+    line-height: 1.04;
+    letter-spacing: -0.025em;
+    text-wrap: balance;
+  }
+
+  .text-link {
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.25em;
+  }
+
+  .text-link:hover {
+    text-decoration-thickness: 4px;
+  }
+
+  /* Project sheets pile up while scrolling, when a whole sheet fits on screen. */
+  @media (min-width: 1024px) and (min-height: 760px) {
+    .sheet-stack > * {
+      position: sticky;
+      top: calc(5.5rem + var(--i) * 0.75rem);
+      min-height: 38rem;
+    }
+  }
+
+  .story-chapter summary {
+    list-style: none;
+    cursor: pointer;
+  }
+
+  .story-chapter summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .story-chapter[open] .chapter-mark {
+    transform: rotate(45deg);
+  }
+}
+
+/* The one page-load moment: the slip lands and its copies fan out behind it. */
+@media (prefers-reduced-motion: no-preference) {
+  .slip-copy {
+    animation: fan-out 700ms 250ms cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+  }
+
+  .chapter-mark {
+    transition: transform 200ms;
+  }
+}
+
+@keyframes fan-out {
+  from {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
 
 ::view-transition-old(root),
@@ -42,4 +147,3 @@ body {
 ::view-transition-new(root) {
   z-index: 9999;
 }
-

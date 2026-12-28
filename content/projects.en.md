@@ -27,6 +27,7 @@ Focus: AI-Powered Personal Finance App
 Description: A personal finance app for web and Android that turns chat messages, receipt photos, and bank statement PDFs into categorized transactions with the help of AI. It also covers multiple wallets, bill reminders, split bills, and Excel/PDF exports, with sensitive data encrypted using AES-256. The web app and backend are my personal project, while the mobile app is developed in partnership with PT Technomonsta Solusi Teknologi.
 Tech Stack: ASP.NET Core 10 (C#), EF Core, MySQL, React, TailwindCSS, OpenAI / Gemini API
 Company: Personal Project
+Featured: yes
 Link: https://alokasi.id/
 Image: /images/alokasi.png
 
@@ -35,5 +36,6 @@ Focus: Invoice Generator Web Application
 Description: Developed a web-based invoice generator application to help individuals and small businesses create, manage, and distribute invoices efficiently. Features include quick invoice creation, customer management, and a clean, user-friendly interface. Built as a personal project with a focus on usability, performance, and flexibility to support various billing needs.
 Tech Stack: Laravel, ReactJS, MySQL
 Company: Personal Project
+Featured: yes
 Link: https://generateinvoice.id/
 Image: /images/generate-invoice.png

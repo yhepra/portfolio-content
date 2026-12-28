@@ -27,6 +27,7 @@ Focus: Aplikasi Keuangan Pribadi dengan AI
 Description: Aplikasi pencatat keuangan pribadi untuk web dan Android yang mengubah pesan chat, foto struk, dan PDF mutasi bank menjadi transaksi berkategori dengan bantuan AI. Dilengkapi beberapa dompet, pengingat tagihan, patungan, serta ekspor Excel/PDF, dengan data sensitif dienkripsi AES-256. Web dan backend adalah proyek pribadi saya, sedangkan aplikasi mobile dikembangkan melalui kerja sama dengan PT Technomonsta Solusi Teknologi.
 Tech Stack: ASP.NET Core 10 (C#), EF Core, MySQL, React, TailwindCSS, OpenAI / Gemini API
 Company: Proyek Pribadi
+Featured: yes
 Link: https://alokasi.id/
 Image: /images/alokasi.png
 
@@ -35,5 +36,6 @@ Focus: Aplikasi Web Generator Invoice
 Description: Mengembangkan aplikasi generator invoice berbasis web untuk membantu individu dan bisnis kecil dalam membuat, mengelola, dan mendistribusikan invoice secara efisien. Fitur yang tersedia meliputi pembuatan invoice secara cepat, manajemen data pelanggan, serta antarmuka yang bersih dan mudah digunakan. Dibangun sebagai proyek pribadi dengan fokus pada kemudahan penggunaan, performa, dan fleksibilitas untuk mendukung berbagai kebutuhan penagihan.
 Tech Stack: Laravel, ReactJS, MySQL
 Company: Proyek Pribadi
+Featured: yes
 Link: https://generateinvoice.id/
 Image: /images/generate-invoice.png

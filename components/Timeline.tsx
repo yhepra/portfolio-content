@@ -1,6 +1,5 @@
 "use client";
 
-import { motion } from "framer-motion";
 import { useLanguage } from "@/components/LanguageContext";
 
 interface TimelineItem {
@@ -78,38 +77,23 @@ const timelineData: Record<"en" | "id", TimelineItem[]> = {
 
 export default function Timeline() {
   const { language } = useLanguage();
-  const items = timelineData[language];
+  // Most recent first.
+  const items = [...timelineData[language]].reverse();
 
   return (
-    <div className="relative border-l border-gray-200 dark:border-gray-700 ml-3 md:ml-6 space-y-12 my-10">
-      {items.map((item, index) => (
-        <motion.div
-          key={index}
-          initial={{ opacity: 0, x: -20 }}
-          whileInView={{ opacity: 1, x: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5, delay: index * 0.2 }}
-          className="relative pl-8 md:pl-12"
+    <ol className="my-14">
+      {items.map((item) => (
+        <li
+          key={item.year}
+          className="grid gap-x-8 gap-y-1 border-t border-line py-6 sm:grid-cols-[2fr_5fr]"
         >
-          {/* Dot */}
-          <span className="absolute top-1 left-[-5px] w-3 h-3 bg-black dark:bg-white rounded-full ring-4 ring-white dark:ring-black" />
-
-          {/* Year */}
-          <span className="text-sm font-mono text-gray-500 dark:text-gray-400 mb-1 block">
-            {item.year}
-          </span>
-
-          {/* Title */}
-          <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-2">
-            {item.title}
-          </h3>
-
-          {/* Description */}
-          <p className="text-gray-600 dark:text-gray-300">
-            {item.description}
-          </p>
-        </motion.div>
+          <p className="text-ink-soft">{item.year}</p>
+          <div>
+            <h3 className="text-xl font-bold leading-snug">{item.title}</h3>
+            <p className="mt-2 max-w-[62ch]">{item.description}</p>
+          </div>
+        </li>
       ))}
-    </div>
+    </ol>
   );
 }
