@@ -1,128 +1,124 @@
 "use client";
 
-import { motion } from "framer-motion";
-import ScrollAnimation from "@/components/ScrollAnimation";
+import type { CSSProperties } from "react";
+import { useLanguage } from "@/components/LanguageContext";
 
 type Project = {
   title: string;
   focus: string;
   description: string;
-  techStack: string[];
+  techStack: string;
   image: string;
-  company?: string;
-  link?: string;
+  company: string;
+  link: string;
+  featured: boolean;
 };
 
-export default function Projects({ content }: { content: string }) {
-  // Parse markdown content manually since we have a specific structure
-  const parseProjects = (markdown: string): Project[] => {
-    const projects: Project[] = [];
-    const sections = markdown.split(/^# /m).filter(Boolean);
-
-    sections.forEach((section) => {
-      const lines = section.split("\n").filter(Boolean);
-      const title = lines[0].trim();
-      let focus = "";
-      let description = "";
-      let techStack: string[] = [];
-      let image = "";
-      let company = "";
-      let link = "";
-
-      lines.slice(1).forEach((line) => {
-        if (line.startsWith("Focus:")) {
-          focus = line.replace("Focus:", "").trim();
-        } else if (line.startsWith("Description:")) {
-          description = line.replace("Description:", "").trim();
-        } else if (line.startsWith("Tech Stack:")) {
-          techStack = line
-            .replace("Tech Stack:", "")
-            .split(",")
-            .map((item) => item.trim());
-        } else if (line.startsWith("Image:")) {
-          image = line.replace("Image:", "").trim();
-        } else if (line.startsWith("Company:")) {
-          company = line.replace("Company:", "").trim();
-        } else if (line.startsWith("Link:")) {
-          link = line.replace("Link:", "").trim();
-        }
-      });
-
-      if (title) {
-        projects.push({ title, focus, description, techStack, image, company, link });
-      }
+// Each project is a "# Title" followed by "Key: value" lines.
+function parseProjects(markdown: string): Project[] {
+  return markdown
+    .split(/^# /m)
+    .filter((section) => section.trim())
+    .map((section) => {
+      const [title, ...lines] = section.split("\n");
+      const field = (key: string) =>
+        lines.find((line) => line.startsWith(`${key}:`))?.slice(key.length + 1).trim() ?? "";
+      return {
+        title: title.trim(),
+        focus: field("Focus"),
+        description: field("Description"),
+        techStack: field("Tech Stack"),
+        image: field("Image"),
+        company: field("Company"),
+        link: field("Link"),
+        featured: field("Featured") === "yes",
+      };
     });
+}
 
-    return projects;
-  };
+const hostname = (link: string) => new URL(link).hostname.replace(/^www\./, "");
+const sheetColors = ["bg-sheet-blue", "bg-sheet-pink", "bg-sheet-canary"];
+const sheetClass = (index: number) =>
+  `${sheetColors[index % sheetColors.length]} grid content-center items-center gap-8 p-6 sm:p-10 lg:gap-14 lg:p-14`;
+const stackIndex = (index: number) => ({ "--i": index }) as CSSProperties;
 
+export default function Projects({ content }: { content: string }) {
+  const { t } = useLanguage();
   const projects = parseProjects(content);
+  const featured = projects.filter((project) => project.featured);
+  const byCompany = new Map<string, Project[]>();
+  for (const project of projects.filter((p) => !p.featured)) {
+    byCompany.set(project.company, [...(byCompany.get(project.company) ?? []), project]);
+  }
 
   return (
-    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-      {projects.map((project, index) => (
-        <ScrollAnimation key={index} delay={index * 0.1}>
-          <motion.div
-            whileHover={{ y: -5 }}
-            className="bg-white dark:bg-gray-900 rounded-xl shadow-lg overflow-hidden border border-gray-100 dark:border-gray-800 h-full flex flex-col"
+    <div className="sheet-stack space-y-6">
+      {featured.map((project, index) => (
+        <article
+          key={project.title}
+          style={stackIndex(index)}
+          className={`${sheetClass(index)} lg:grid-cols-[5fr_6fr]`}
+        >
+          <div>
+            <h3 className="display text-[1.6rem] sm:text-4xl">{project.title}</h3>
+            <p className="mt-3 text-lg font-semibold leading-snug">{project.focus}</p>
+            <p className="mt-4 max-w-[60ch]">{project.description}</p>
+            <p className="mt-4 text-sm text-ink-soft">
+              {t("builtWith")} {project.techStack}
+            </p>
+            <a href={project.link} target="_blank" rel="noopener noreferrer" className="text-link mt-6 inline-block">
+              {t("open")} {hostname(project.link)}
+            </a>
+          </div>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={project.image}
+            alt={`${t("screenshotOf")} ${project.title}`}
+            width={1000}
+            height={625}
+            loading="lazy"
+            className="order-first h-auto w-full lg:order-none"
+          />
+        </article>
+      ))}
+
+      {[...byCompany].map(([company, items], i) => {
+        const index = featured.length + i;
+        return (
+          <article
+            key={company}
+            style={stackIndex(index)}
+            className={`${sheetClass(index)} lg:grid-cols-[4fr_7fr]`}
           >
-            <div className="h-48 overflow-hidden relative group">
+            <div>
+              <h3 className="display text-[1.6rem] sm:text-4xl">{company}</h3>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src={project.image}
-                alt={project.title}
+                src={items[0].image}
+                alt=""
+                width={500}
+                height={500}
                 loading="lazy"
-                className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                className="mt-6 aspect-[5/4] w-full max-w-sm bg-white object-cover"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
-                <span className="text-white text-sm font-medium">{project.focus}</span>
-              </div>
+              <a href={items[0].link} target="_blank" rel="noopener noreferrer" className="text-link mt-6 inline-block">
+                {t("open")} {hostname(items[0].link)}
+              </a>
             </div>
-
-            <div className="p-6 flex-1 flex flex-col">
-              <h3 className="text-xl font-bold mb-2 text-gray-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
-                <a href={project.link} target="_blank" rel="noopener noreferrer">
-                  {project.title}
-                </a>
-              </h3>
-              
-              <div className="mb-4">
-                <span className="text-xs font-semibold uppercase tracking-wider text-blue-600 dark:text-blue-400">
-                  {project.focus}
-                </span>
-                {project.company && (
-                  <div className="text-xs text-gray-500 dark:text-gray-400 mt-1 flex items-center gap-1">
-                    <span>@</span>
-                    <a 
-                      href={project.link} 
-                      target="_blank" 
-                      rel="noopener noreferrer"
-                      className="hover:text-blue-600 dark:hover:text-blue-400 transition-colors underline decoration-dotted"
-                    >
-                      {project.company}
-                    </a>
-                  </div>
-                )}
-              </div>
-
-              <p className="text-gray-600 dark:text-gray-300 text-sm mb-6 flex-1">
-                {project.description}
-              </p>
-
-              <div className="flex flex-wrap gap-2 mt-auto">
-                {project.techStack.map((tech, i) => (
-                  <span
-                    key={i}
-                    className="px-2 py-1 bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 text-xs font-medium rounded-md border border-gray-200 dark:border-gray-700"
-                  >
-                    {tech}
-                  </span>
-                ))}
-              </div>
-            </div>
-          </motion.div>
-        </ScrollAnimation>
-      ))}
+            <ul className="divide-y divide-ink/25">
+              {items.map((project) => (
+                <li key={project.title} className="py-5 first:pt-0 last:pb-0">
+                  <h4 className="text-xl font-bold leading-snug">{project.title}</h4>
+                  <p className="mt-2 max-w-[68ch] text-base">{project.description}</p>
+                  <p className="mt-2 text-sm text-ink-soft">
+                    {t("builtWith")} {project.techStack}
+                  </p>
+                </li>
+              ))}
+            </ul>
+          </article>
+        );
+      })}
     </div>
   );
 }
