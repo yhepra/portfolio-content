@@ -2,7 +2,7 @@
 
 **Backend**
 - C#, ASP.NET MVC, .NET Framework
-- .NET Core (sedang dipelajari)
+- ASP.NET Core, EF Core
 - Quarkus (Java)
 - Laravel (PHP)
 
@@ -13,9 +13,9 @@
 
 **Frontend & Mobile**
 - JavaScript, jQuery, DevExtreme
-- React
+- React, TailwindCSS
 - Flutter (Dart)
 
 **Tools**
-- GitHub, GitLab
+- GitHub, GitLab, Docker
 - Visual Studio, Visual Studio Code
