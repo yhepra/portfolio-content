@@ -19,11 +19,11 @@ export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const { activeSection, setActiveSection } = useActiveSection();
   const { language, setLanguage, t } = useLanguage();
-  const { theme, setTheme } = useTheme();
+  const { resolvedTheme, setTheme } = useTheme();
   const [mounted, setMounted] = useState(false);
 
   const toggleTheme = (e: React.MouseEvent<HTMLButtonElement>) => {
-    const isDark = theme === "dark";
+    const isDark = resolvedTheme === "dark";
     const newTheme = isDark ? "light" : "dark";
 
     // @ts-ignore
@@ -74,7 +74,9 @@ export default function Navbar() {
           }
         });
       },
-      { threshold: 0.5 }
+      // Track whichever section crosses the middle of the viewport, so sections
+      // taller than the screen are detected too.
+      { rootMargin: "-50% 0px -50% 0px" }
     );
 
     document.querySelectorAll("section[id]").forEach((section) => {
@@ -128,7 +130,7 @@ export default function Navbar() {
                 className="p-2 rounded-md text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-50"
                 aria-label="Toggle Theme"
               >
-                {mounted && theme === "dark" ? <Sun size={20} /> : <Moon size={20} />}
+                {mounted && resolvedTheme === "dark" ? <Sun size={20} /> : <Moon size={20} />}
               </button>
             </div>
           </div>
@@ -146,7 +148,7 @@ export default function Navbar() {
                 onClick={toggleTheme}
                 className="p-2 rounded-md text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-50"
               >
-                {mounted && theme === "dark" ? <Sun size={20} /> : <Moon size={20} />}
+                {mounted && resolvedTheme === "dark" ? <Sun size={20} /> : <Moon size={20} />}
               </button>
             </div>
             <button
