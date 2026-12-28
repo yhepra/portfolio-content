@@ -24,4 +24,4 @@ I focus on understanding business rules before writing code, especially in compl
 
 ## Today
 
-Today, I am a .NET Developer with over two years of professional experience in enterprise HR systems. I continue to improve my skills, particularly in .NET Core and system modernization, while maintaining a strong sense of responsibility for the systems I build.
+Today, I am a .NET Developer with over three years of professional experience in enterprise HR systems. I continue to improve my skills, particularly in .NET Core and system modernization, while maintaining a strong sense of responsibility for the systems I build.

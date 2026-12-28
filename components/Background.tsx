@@ -27,6 +27,12 @@ export default function Background() {
           blob1: "bg-teal-900/20 dark:bg-teal-500/10",
           blob2: "bg-cyan-900/20 dark:bg-cyan-500/10",
         };
+      case "projects":
+        return {
+          cursor: "bg-indigo-900/30 dark:bg-indigo-500/20",
+          blob1: "bg-cyan-900/20 dark:bg-cyan-500/10",
+          blob2: "bg-purple-900/20 dark:bg-purple-500/10",
+        };
       case "contact":
         return {
           cursor: "bg-orange-900/30 dark:bg-orange-500/20",

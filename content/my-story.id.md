@@ -24,4 +24,4 @@ Saya fokus memahami aturan bisnis sebelum menulis kode, terutama dalam sistem ya
 
 ## Hari Ini
 
-Saat ini, saya adalah .NET Developer dengan pengalaman profesional lebih dari dua tahun dalam sistem HR perusahaan. Saya terus meningkatkan keterampilan saya, khususnya dalam .NET Core dan modernisasi sistem, sambil mempertahankan rasa tanggung jawab yang kuat terhadap sistem yang saya bangun.
+Saat ini, saya adalah .NET Developer dengan pengalaman profesional lebih dari tiga tahun dalam sistem HR perusahaan. Saya terus meningkatkan keterampilan saya, khususnya dalam .NET Core dan modernisasi sistem, sambil mempertahankan rasa tanggung jawab yang kuat terhadap sistem yang saya bangun.

@@ -18,9 +18,15 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const title = "Yoga Hendrapratama (Yhepra) | .NET Developer";
+const description =
+  "Portfolio of Yoga Hendrapratama, a .NET Developer working on enterprise HRIS, payroll, attendance, and reporting systems.";
+
 export const metadata: Metadata = {
-  title: "Yhepra | .NET Developer",
-  description: "Personal portfolio of Yhepra, an Enterprise .NET Developer.",
+  title,
+  description,
+  openGraph: { title, description, type: "website" },
+  twitter: { card: "summary", title, description },
 };
 
 export default function RootLayout({

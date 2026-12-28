@@ -23,6 +23,8 @@ const fadeInUp = {
 };
 
 const markdownComponents: Components = {
+  // The section already renders its own title above the timeline.
+  h1: () => null,
   p: ({ children }) => (
     <motion.p {...fadeInUp} className="mb-4">
       {children}
@@ -45,11 +47,23 @@ const markdownComponents: Components = {
   ),
 };
 
+const homeComponents: Components = {
+  h1: ({ children }) => (
+    <h1 className="text-4xl sm:text-5xl break-words">{children}</h1>
+  ),
+};
+
+const contactComponents: Components = {
+  h1: ({ children }) => (
+    <h2 className="text-3xl font-bold mt-0 mb-6">{children}</h2>
+  ),
+};
+
 const techStackComponents: Components = {
   h1: ({ children }) => (
-    <motion.h1 {...fadeInUp} className="text-3xl font-bold mb-8 text-gray-900 dark:text-white">
+    <motion.h2 {...fadeInUp} className="text-3xl font-bold mt-0 mb-8 text-gray-900 dark:text-white">
       {children}
-    </motion.h1>
+    </motion.h2>
   ),
   p: ({ children }) => (
     <motion.div {...fadeInUp} className="mb-4 mt-8">
@@ -104,7 +118,7 @@ export default function ContentSwitcher({
       <section id="home" className="scroll-mt-24 min-h-[calc(100vh-8rem)] flex flex-col justify-center">
         <ScrollAnimation>
           <div className="prose prose-lg dark:prose-invert max-w-none">
-            <ReactMarkdown>{content.home[language]}</ReactMarkdown>
+            <ReactMarkdown components={homeComponents}>{content.home[language]}</ReactMarkdown>
           </div>
         </ScrollAnimation>
       </section>
@@ -143,7 +157,7 @@ export default function ContentSwitcher({
       <section id="contact" className="scroll-mt-24 min-h-[calc(100vh-8rem)] flex flex-col justify-center">
         <ScrollAnimation>
           <div className="prose prose-lg dark:prose-invert max-w-none">
-            <ReactMarkdown>{content.contact[language]}</ReactMarkdown>
+            <ReactMarkdown components={contactComponents}>{content.contact[language]}</ReactMarkdown>
           </div>
           <ContactSocials />
         </ScrollAnimation>

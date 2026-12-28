@@ -1,7 +1,6 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { useLanguage } from "@/components/LanguageContext";
 import ScrollAnimation from "@/components/ScrollAnimation";
 
 type Project = {
@@ -15,12 +14,10 @@ type Project = {
 };
 
 export default function Projects({ content }: { content: string }) {
-  const { t } = useLanguage();
-
   // Parse markdown content manually since we have a specific structure
   const parseProjects = (markdown: string): Project[] => {
     const projects: Project[] = [];
-    const sections = markdown.split("# ").filter(Boolean);
+    const sections = markdown.split(/^# /m).filter(Boolean);
 
     sections.forEach((section) => {
       const lines = section.split("\n").filter(Boolean);
@@ -74,6 +71,7 @@ export default function Projects({ content }: { content: string }) {
               <img
                 src={project.image}
                 alt={project.title}
+                loading="lazy"
                 className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">

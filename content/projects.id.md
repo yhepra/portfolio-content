@@ -26,6 +26,6 @@ Image: /images/spisy-enterprise.png
 Focus: Aplikasi Web Generator Invoice
 Description: Mengembangkan aplikasi generator invoice berbasis web untuk membantu individu dan bisnis kecil dalam membuat, mengelola, dan mendistribusikan invoice secara efisien. Fitur yang tersedia meliputi pembuatan invoice secara cepat, manajemen data pelanggan, serta antarmuka yang bersih dan mudah digunakan. Dibangun sebagai proyek pribadi dengan fokus pada kemudahan penggunaan, performa, dan fleksibilitas untuk mendukung berbagai kebutuhan penagihan.
 Tech Stack: Laravel, ReactJS, MySQL
-Company: Personal Project
+Company: Proyek Pribadi
 Link: https://generateinvoice.id/
 Image: /images/generate-invoice.png
