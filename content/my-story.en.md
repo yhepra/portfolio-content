@@ -16,7 +16,11 @@ I also served as Head of the Academic Division in a student organization, which 
 
 In July 2023, I started my professional career as a .NET Developer at PT Sakura System Solutions in Jakarta.
 
-I work on enterprise HRIS/HRSS applications in a multi-company environment, handling Payroll, Attendance, Leave, Overtime, and Reporting modules. My responsibilities include module development, change request handling, bug fixing, report customization, system migration, and collaborating directly with HR and IT stakeholders. I have also been trusted as a PIC Developer on several projects.
+Until January 2026, I worked on enterprise HRIS/HRSS applications in a multi-company environment, handling Payroll, Attendance, Leave, Overtime, and Reporting modules. My responsibilities included module development, change request handling, bug fixing, report customization, system migration, and collaborating directly with HR and IT stakeholders. I was also trusted as a PIC Developer on several projects.
+
+From November 2025 to January 2026, I was also a Project Coordinator at TechnoMonsta, coordinating the development of the HaiSawit mobile application and connecting the client with the technical team.
+
+Since March 2026, I have been a Software Engineer at NawaData, working as an independent contractor via Diksha Teknologi Indonesia. I develop risk management modules for banking clients on the OneRisk platform using VB.NET, SQL Server stored procedures, and SSRS.
 
 ## Building My Own Product
 
@@ -30,4 +34,4 @@ I focus on understanding business rules before writing code, especially in compl
 
 ## Today
 
-Today, I am a .NET Developer with over three years of professional experience in enterprise HR systems. I continue to improve my skills, particularly in .NET Core and system modernization, while maintaining a strong sense of responsibility for the systems I build.
+Today, I am a .NET Developer with over three years of professional experience in enterprise systems, spanning HR, payroll, and financial risk management. I continue to improve my skills, particularly in ASP.NET Core and system modernization, while maintaining a strong sense of responsibility for the systems I build.

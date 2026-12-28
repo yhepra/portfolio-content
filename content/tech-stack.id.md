@@ -1,14 +1,15 @@
 # Tech Stack
 
 **Backend**
-- C#, ASP.NET MVC, .NET Framework
+- C#, VB.NET, .NET Framework
+- ASP.NET MVC, ASP.NET Web Forms
 - ASP.NET Core, EF Core
 - Quarkus (Java)
 - Laravel (PHP)
 
 **Database & Reporting**
-- SQL Server, MySQL
-- RDLC, ClosedXML, JasperReports
+- SQL Server (Stored Procedures), MySQL
+- SSRS, RDLC, ClosedXML, JasperReports
 - Dapper
 
 **Frontend & Mobile**
