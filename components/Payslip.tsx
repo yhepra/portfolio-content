@@ -17,8 +17,9 @@ function overtimePay(hours: number) {
 
 const copy = {
   en: {
-    title: "Payslip",
-    hint: "Tap a day to mark it absent, or change the overtime. The pay is recalculated.",
+    title: "Try the payroll logic",
+    intro: "A small example of the systems I build: attendance and overtime turned into pay.",
+    hint: "Tap a day to mark it absent, or change the overtime.",
     day: "Day",
     present: "present",
     absent: "absent",
@@ -30,11 +31,12 @@ const copy = {
     absence: "Unpaid absence",
     overtimePay: "Overtime pay",
     total: "Take-home pay",
-    note: "Sample figures, before tax and BPJS.",
+    note: "Not real data. Sample figures, before tax and BPJS.",
   },
   id: {
-    title: "Slip gaji",
-    hint: "Ketuk hari untuk menandai absen, atau ubah jam lembur. Gajinya dihitung ulang.",
+    title: "Coba logika payroll",
+    intro: "Contoh kecil dari sistem yang saya bangun: absensi dan lembur dihitung menjadi gaji.",
+    hint: "Ketuk hari untuk menandai absen, atau ubah jam lembur.",
     day: "Hari",
     present: "hadir",
     absent: "absen",
@@ -46,7 +48,7 @@ const copy = {
     absence: "Potongan absen",
     overtimePay: "Upah lembur",
     total: "Gaji diterima",
-    note: "Angka contoh, sebelum pajak dan BPJS.",
+    note: "Bukan data asli. Angka contoh, sebelum pajak dan BPJS.",
   },
 };
 
@@ -76,9 +78,10 @@ export default function Payslip() {
 
       <section aria-label={c.title} className="bg-sheet p-5 sm:p-7">
         <h2 className="text-2xl font-bold">{c.title}</h2>
-        <p className="mt-1 text-sm leading-snug text-ink-soft">{c.hint}</p>
+        <p className="mt-2 leading-snug">{c.intro}</p>
+        <p className="mt-5 text-sm leading-snug text-ink-soft">{c.hint}</p>
 
-        <div className="mt-5 grid grid-cols-10 gap-1.5">
+        <div className="mt-2 grid grid-cols-10 gap-1.5">
           {Array.from({ length: WORKING_DAYS }, (_, i) => i + 1).map((day) => {
             const isAbsent = absent.includes(day);
             return (
