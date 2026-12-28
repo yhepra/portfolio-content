@@ -18,6 +18,12 @@ In July 2023, I started my professional career as a .NET Developer at PT Sakura 
 
 I work on enterprise HRIS/HRSS applications in a multi-company environment, handling Payroll, Attendance, Leave, Overtime, and Reporting modules. My responsibilities include module development, change request handling, bug fixing, report customization, system migration, and collaborating directly with HR and IT stakeholders. I have also been trusted as a PIC Developer on several projects.
 
+## Building My Own Product
+
+Outside my main job, I build Alokasi, an AI-assisted personal finance app. Users send a chat message, a receipt photo, or a bank statement PDF, and Alokasi turns it into categorized transactions.
+
+Alokasi started as a personal project. I develop the web app and backend with ASP.NET Core, MySQL, and React. Along the way, I partnered with PT Technomonsta Solusi Teknologi to bring it to mobile. The project has taught me to see a product as a whole, from designing features to keeping user data secure.
+
 ## How I Work
 
 I focus on understanding business rules before writing code, especially in complex systems like payroll where accuracy is critical. I prefer readable, maintainable solutions over quick fixes and value clear communication and careful handling of system changes.

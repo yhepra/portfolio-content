@@ -18,6 +18,12 @@ Pada Juli 2023, saya memulai karir profesional saya sebagai .NET Developer di PT
 
 Saya bekerja pada aplikasi HRIS/HRSS perusahaan di lingkungan multi-perusahaan, menangani modul Penggajian (Payroll), Absensi, Cuti, Lembur, dan Pelaporan. Tanggung jawab saya meliputi pengembangan modul, penanganan permintaan perubahan (change request), perbaikan bug, kustomisasi laporan, migrasi sistem, dan berkolaborasi langsung dengan pemangku kepentingan HR dan IT. Saya juga dipercaya sebagai PIC Developer di beberapa proyek.
 
+## Membangun Produk Sendiri
+
+Di luar pekerjaan utama, saya membangun Alokasi, aplikasi pencatat keuangan pribadi dengan bantuan AI. Pengguna cukup mengirim chat, foto struk, atau PDF mutasi bank, lalu Alokasi mengubahnya menjadi transaksi yang sudah berkategori.
+
+Alokasi berawal sebagai proyek pribadi. Saya mengembangkan web dan backend-nya dengan ASP.NET Core, MySQL, dan React. Di tengah perjalanan, saya bekerja sama dengan PT Technomonsta Solusi Teknologi untuk menghadirkan versi mobile-nya. Dari proyek ini, saya belajar melihat sebuah produk secara utuh, mulai dari merancang fitur hingga menjaga keamanan data penggunanya.
+
 ## Cara Saya Bekerja
 
 Saya fokus memahami aturan bisnis sebelum menulis kode, terutama dalam sistem yang kompleks seperti penggajian di mana akurasi sangat penting. Saya lebih memilih solusi yang mudah dibaca dan dipelihara daripada perbaikan cepat, serta menghargai komunikasi yang jelas dan penanganan perubahan sistem yang hati-hati.
