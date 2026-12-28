@@ -24,8 +24,9 @@ Image: /images/spisy-enterprise.png
 
 # Alokasi
 Focus: AI-Powered Personal Finance App
-Description: A personal finance app for web and Android that turns chat messages, receipt photos, and bank statement PDFs into categorized transactions with the help of AI. It also covers multiple wallets, recurring bill reminders, split bills and debts with friends, shared wallets, and Excel/PDF exports, with sensitive data encrypted using AES-256.
+Description: A personal finance app for web and Android that turns chat messages, receipt photos, and bank statement PDFs into categorized transactions with the help of AI. It also covers multiple wallets, bill reminders, split bills, and Excel/PDF exports, with sensitive data encrypted using AES-256. The web app and backend are my personal project, while the mobile app is developed in partnership with PT Technomonsta Solusi Teknologi.
 Tech Stack: React
+Company: Personal Project
 Link: https://alokasi.id/
 Image: /images/alokasi.png
 

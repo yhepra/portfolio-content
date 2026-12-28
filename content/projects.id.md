@@ -24,8 +24,9 @@ Image: /images/spisy-enterprise.png
 
 # Alokasi
 Focus: Aplikasi Keuangan Pribadi dengan AI
-Description: Aplikasi pencatat keuangan pribadi untuk web dan Android yang mengubah pesan chat, foto struk, dan PDF mutasi bank menjadi transaksi berkategori dengan bantuan AI. Dilengkapi beberapa dompet, pengingat tagihan rutin, patungan dan hutang piutang bersama teman, dompet bersama, serta ekspor Excel/PDF, dengan data sensitif dienkripsi AES-256.
+Description: Aplikasi pencatat keuangan pribadi untuk web dan Android yang mengubah pesan chat, foto struk, dan PDF mutasi bank menjadi transaksi berkategori dengan bantuan AI. Dilengkapi beberapa dompet, pengingat tagihan, patungan, serta ekspor Excel/PDF, dengan data sensitif dienkripsi AES-256. Web dan backend adalah proyek pribadi saya, sedangkan aplikasi mobile dikembangkan melalui kerja sama dengan PT Technomonsta Solusi Teknologi.
 Tech Stack: React
+Company: Proyek Pribadi
 Link: https://alokasi.id/
 Image: /images/alokasi.png
 
